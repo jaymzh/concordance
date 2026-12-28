@@ -104,7 +104,7 @@ static const TModel ModelList[]={
 	{ MFG_UNK,	"Unknown",			NULL },
 	{ MFG_HAR,	"Harmony 700",		"Molson" },
 	{ MFG_HAR,      "Harmony 515",          NULL },
-	{ MFG_UNK,	"Unknown",			NULL },
+	{ MFG_HAR,	"Harmony 510",			NULL },
 	{ MFG_HAR,	"Harmony 700i",			NULL },
 // 70
 	{ MFG_UNK,	"Unknown",			NULL },
