@@ -14,9 +14,9 @@ AC_ARG_ENABLE(
   mime-update,
 	AS_HELP_STRING([--disable-mime-update],
 	               [Disable the MIME database update]),
-	[disable_mime=yes],
-	[disable_mime=no])
-if test "x$disable_mime" = "xno"; then
+	[mime_update=$enableval],
+	[mime_update=yes])
+if test "x$mime_update" != "xno"; then
 	if test "x$UPDATE_MIME_DATABASE" != "xno"; then
      HAVE_NEW_MIME=yes
      AC_DEFINE(HAVE_NEW_MIME,1,[update mime database?])
