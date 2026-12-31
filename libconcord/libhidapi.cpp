@@ -64,6 +64,7 @@ void ShutdownUSB()
 {
     if (h_dev) {
         hid_close(h_dev);
+        h_dev = NULL;
     }
 }
 
