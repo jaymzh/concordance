@@ -20,6 +20,7 @@ Don't see your model? We may have missed one. Just give it a shot, and if you ru
 | 9 | 36x<br/>51x<br/>52x<br/>55x | Working | Working | Working | |
 | 10 | 890<br/>895 | Working | Not working | Not working | |
 | 12 | One | Working | Working | Not working | |
+| 14 | 650 | Working | Untested | Not working | Config update verified on one unit (skin 72, firmware 0.4) |
 | 14 | 700 | Working | Believed working | Not working | Needs kernel > 2.6.37 |
 | 15 | 900 | Working | Working | Not working | Not yet supported on Mac |
 | 15 | 1000<br/>1000i<br/>1100<br/>Xbox | Working | Not working | Not working | Not yet supported on Mac |
